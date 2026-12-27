@@ -18,6 +18,7 @@
   const ICONS = {
     menu: svg('<path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/>'),
     instagram: svg('<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="16.8" cy="7.2" r=".6"/>'),
+    youtube: svg('<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>'),
     talk: svg('<path class="fill" d="M12 3a9 9 0 0 0-7.9 13.3L3 21l4.700-1.100A9 9 0 1 0 12 3Z"/><path class="dots" d="M8 12h.01M12 12h.01M16 12h.01"/>'),
     phone: svg('<path class="fill" d="M8.300 3.500 10.200 8 8 9.900a12.500 12.500 0 0 0 6.100 6.100L16 13.800l4.500 1.900v3.300a1.700 1.700 0 0 1-1.900 1.600A16.300 16.300 0 0 1 3.400 5.400 1.700 1.700 0 0 1 5 3.500Z"/>'),
   };
@@ -36,6 +37,7 @@
       <div class="top-social">
         <a href="https://www.instagram.com/real_hoo_ki/" ${NEW_TAB} aria-label="인스타그램">${ICONS.instagram}</a>
         <a href="https://blog.naver.com/rofnine" ${NEW_TAB} aria-label="네이버 블로그"><b>B</b></a>
+        <a href="https://www.youtube.com/channel/UCWoeEIxSUqy7-MSb45lcRIA" ${NEW_TAB} aria-label="유튜브">${ICONS.youtube}</a>
         <a href="${TALK_URL}" ${NEW_TAB} aria-label="네이버 톡톡">${ICONS.talk}</a>
         <a href="tel:010-8246-1832" aria-label="전화">${ICONS.phone}</a>
       </div>
