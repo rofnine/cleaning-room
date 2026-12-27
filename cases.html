@@ -1,76 +1,63 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>작업 사례 | 두껍아 두껍아</title>
-  <meta name="description" content="천안·아산과 충남 지역의 입주청소, 이사청소, 거주청소 실제 작업 사례를 확인하세요.">
-  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
-  <link rel="stylesheet" href="./style.css?v=20260630-ui1">
-  <link rel="stylesheet" href="./css/content-pages.css?v=20260630-ui2">
-  <link rel="stylesheet" href="./css/top-menu.css?v=20261227-2">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 | 두껍아 두껍아</title>
+    <meta name="description" content="천안·아산, 충남과 인근 지역에서 직접 작업한 입주청소, 이사청소, 거주청소 현장 사진.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./css/home-new.css?v=20261227-6">
+    <link rel="stylesheet" href="./css/top-menu.css?v=20261227-4">
+    <link rel="stylesheet" href="./css/portfolio.css?v=20261227-1">
 </head>
-<body class="case-page">
-  <header class="top is-page" data-site-header data-current-page="cases"></header>
-  <main>
-    <section class="case-hero">
-      <div class="content-shell case-hero-inner">
-        <p class="content-kicker">REAL CLEANING RECORD</p>
-        <h1>사진보다 과정이<br>신뢰를 만듭니다</h1>
-        <p>실제 현장의 청소 범위와 마감 과정을 확인하고, 우리 집과 비슷한 사례를 찾아보세요.</p>
-      </div>
-    </section>
+<body>
+    <header class="top" data-site-header data-current-page="cases"></header>
 
-    <section class="case-trust-strip" aria-label="작업 관리 기준">
-      <div class="content-shell">
-        <article><span>01</span><div><strong>실제 현장기록</strong><p>청소 현장의 사진과 작업 내용을 기록합니다.</p></div></article>
-        <article><span>02</span><div><strong>작업 전후 확인</strong><p>오염 구역과 마감 상태를 단계별로 확인합니다.</p></div></article>
-        <article><span>03</span><div><strong>관리자 마감 점검</strong><p>작업 완료 후 최종 범위를 다시 점검합니다.</p></div></article>
-      </div>
-    </section>
+    <main>
+        <section class="pf-hero"><h1>포트폴리오</h1><p>직접 다녀온 집들을 사진으로 남깁니다</p></section>
 
-    <section class="content-section case-records-section case-records-only" id="field-cases">
-      <div class="content-shell">
-        <div class="content-section-head case-section-heading">
-          <div class="case-section-copy">
-            <a class="case-blog-link" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener">네이버 블로그 전체 기록 보기</a>
-            <p class="content-kicker">FIELD CASES</p>
-            <h2>최근 청소 현장</h2>
-            <p>블로그에 등록된 최신 작업 현장을 불러옵니다.</p>
-          </div>
+        <div class="pf-filter" role="group" aria-label="청소 종류">
+            <button type="button" data-filter="all" aria-pressed="true">전체</button>
+            <button type="button" data-filter="in" aria-pressed="false">입주청소</button>
+            <button type="button" data-filter="out" aria-pressed="false">이사청소</button>
+            <button type="button" data-filter="living" aria-pressed="false">거주청소</button>
+            <button type="button" data-filter="care" aria-pressed="false">살균·케어</button>
         </div>
-        <div class="case-filters" aria-label="작업사례 유형">
-          <button class="is-active" type="button" data-case-filter="all">전체</button>
-          <button type="button" data-case-filter="move_in">입주청소</button>
-          <button type="button" data-case-filter="move_out">이사청소</button>
-          <button type="button" data-case-filter="occupied">거주청소</button>
-          <button type="button" data-case-filter="special">특수 케어</button>
-        </div>
-        <div class="case-grid case-record-grid" data-blog-cases>
-          <article class="case-card case-card-featured"><div class="case-card-placeholder">현장사진 준비 중</div><small>최근 현장 기록</small><h3>현장기록을 불러오고 있습니다</h3><p>잠시만 기다려주세요.</p></article>
-        </div>
-        <p class="case-empty" data-case-empty hidden>선택한 유형의 현장기록은 블로그에서 더 확인할 수 있습니다.</p>
-      </div>
-    </section>
 
-    <section class="content-section case-story-section" aria-label="고객이 남긴 이야기">
-      <div class="content-shell">
-        <div class="content-section-head case-section-heading"><div><p class="content-kicker">CUSTOMER STORIES</p><h2>작업이 끝난 뒤<br>고객이 남긴 이야기</h2><p>실제 상담 후 자주 전달받는 만족 포인트를 후기 형식으로 정리했습니다.</p></div></div>
-        <div class="case-story-grid">
-          <article class="case-story-card"><div class="stars">★★★★★</div><p>입주 전 먼지가 많았는데 창틀과 주방 수납장 안쪽까지 정리돼 바로 짐을 넣을 수 있었어요.</p><span>천안 입주청소 고객</span></article>
-          <article class="case-story-card"><div class="stars">★★★★★</div><p>일정은 먼저 잡고 상담으로 확정하는 방식이라 부담이 적었고 설명도 차분해서 믿고 맡겼습니다.</p><span>아산 이사청소 고객</span></article>
-          <article class="case-story-card"><div class="stars">★★★★★</div><p>욕실 물때와 주방 기름때가 걱정이었는데 마감 확인까지 해주셔서 결과가 깔끔했습니다.</p><span>충남 거주청소 고객</span></article>
-          <article class="case-story-card"><div class="stars">★★★★★</div><p>가전 청소 옵션을 같이 신청했는데 예상 견적과 추가 설명이 분리되어 금액 확인이 쉬웠어요.</p><span>천안 프리미엄 청소 고객</span></article>
-          <article class="case-story-card"><div class="stars">★★★★★</div><p>청소 후 사진으로 다시 확인해주셔서 놓친 곳 없이 끝났다는 느낌을 받았습니다.</p><span>아산 입주청소 고객</span></article>
-        </div>
-      </div>
-    </section>
-  </main>
+        <!-- 새 현장은 아래 a 태그 한 줄을 복사해 맨 위에 넣는다. data-type: in 입주, out 이사, living 거주, care 케어 -->
+        <section class="pf-wall" aria-label="작업 현장">
+            <a class="pf-tile" data-type="in living" href="https://blog.naver.com/rofnine/224325783450" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/taean-country-house.jpg" alt="태안 전원주택 청소 현장"><span><strong>태안 전원주택</strong>충남 태안<small>이삿짐이 먼저 들어온 집, 동선을 나누어 작업했습니다.</small></span></a>
+            <a class="pf-tile" data-type="in living" href="https://blog.naver.com/rofnine/224319732113" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/jincheon-34.jpg" alt="충북혁신리슈빌 · 동일하이빌 청소 현장"><span><strong>충북혁신리슈빌 · 동일하이빌</strong>충북 진천 · 34평, 34평<small>공사 분진이 남은 집과 생활 오염이 쌓인 집을 함께 다녀왔습니다.</small></span></a>
+            <a class="pf-tile" data-type="in out care" href="https://blog.naver.com/rofnine/224314989117" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/yesan-33-16.jpg" alt="세광엔리치 · 오성그린임대 청소 현장"><span><strong>세광엔리치 · 오성그린임대</strong>충남 예산 · 33평, 16평<small>리모델링 뒤 분진과 샷시 곰팡이를 정리했습니다.</small></span></a>
+            <a class="pf-tile" data-type="in" href="https://blog.naver.com/rofnine/224308432441" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/daejeon-doan-34.jpg" alt="도안트리플시티 5단지 청소 현장"><span><strong>도안트리플시티 5단지</strong>대전 유성구 · 34평<small>창틀 레일과 수납장 안쪽, 베란다 모서리까지 닦았습니다.</small></span></a>
+            <a class="pf-tile" data-type="in out care" href="https://blog.naver.com/rofnine/224303236041" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/wonju-danyang.jpg" alt="동문디이스트 · 일반주택 청소 현장"><span><strong>동문디이스트 · 일반주택</strong>원주 31평 · 단양 투룸<small>가전 청소와 살균 케어까지 함께 진행했습니다.</small></span></a>
+            <a class="pf-tile" data-type="in" href="https://blog.naver.com/rofnine/224303183230" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/cheonan-citypradium-24.gif" alt="시티프라디움 4차 청소 현장"><span><strong>시티프라디움 4차</strong>천안 불당동 · 24평<small>빈집일 때 서랍과 배수구, 창틀을 집중해서 살폈습니다.</small></span></a>
+            <a class="pf-tile" data-type="in out" href="https://blog.naver.com/rofnine/224302006841" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/dangjin-cheonan.jpg" alt="호반써밋 · 코오롱하늘채 청소 현장"><span><strong>호반써밋 · 코오롱하늘채</strong>당진 34평 · 천안 24평<small>두 집의 창틀과 욕실에 남은 공사 먼지를 닦았습니다.</small></span></a>
+            <a class="pf-tile pf-text pf-blog" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer"><strong>더 많은 현장은<br>블로그에 있습니다</strong><em>블로그 보기</em></a>
+            <a class="pf-tile pf-text" href="./estimate.html"><strong>우리 집도<br>맡겨볼까요?</strong><em>견적문의</em></a>
+        </section>
 
-  <footer class="content-footer"><div class="content-shell"><p>두껍아 두껍아 입주청소</p><p>상담 010-8246-1832</p></div></footer>
-  <script src="./js/config.js?v=20260623-live1"></script>
-  <script src="./js/site/site-header.js?v=20261227-7"></script>
-  <script type="module" src="./js/pages/home-account.js?v=20260630-auth2"></script>
-  <script type="module" src="./js/pages/cases-page.js?v=20260624-cases2"></script>
+        <section class="pf-read">
+            <h2>청소 전에 읽어보세요</h2>
+            <a href="https://blog.naver.com/rofnine/224288007420" target="_blank" rel="noopener noreferrer"><strong>새집 주방에서 냄새가 나는 이유</strong><span>싱크대 하부장과 배수구, 서랍 레일</span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+            <a href="https://blog.naver.com/rofnine/224284993692" target="_blank" rel="noopener noreferrer"><strong>새 욕실에 묻어나는 하얀 가루</strong><span>타일과 줄눈에 남은 백시멘트</span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social"><a href="https://www.instagram.com/real_hoo_ki/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><i class="ph ph-instagram-logo"></i></a><a href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><b>B</b></a><a href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer" aria-label="네이버 톡톡"><i class="ph-fill ph-chat-circle-dots"></i></a><a href="tel:010-8246-1832" aria-label="전화"><i class="ph-fill ph-phone"></i></a></div>
+        <p class="foot-links"><a href="./notice.html">공지사항</a><a href="./faq.html">자주 묻는 질문</a></p>
+        <p>상호: 두껍아 두껍아 | 전화: 010-8246-1832 | 상담 시간: 오전 9시 ~ 오후 9시</p>
+        <p>&copy; 2026 두껍아 두껍아</p>
+    </footer>
+
+    <nav class="float" aria-label="빠른 상담">
+        <a class="talk" href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i>톡톡문의</a>
+        <a href="tel:010-8246-1832"><i class="ph-fill ph-phone" aria-hidden="true"></i>전화상담</a>
+    </nav>
+
+    <script src="./js/site/site-header.js?v=20261227-8"></script>
+    <script src="./js/pages/portfolio.js?v=20261227-1"></script>
 </body>
 </html>

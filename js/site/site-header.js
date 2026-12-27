@@ -40,7 +40,7 @@
         <a href="${TALK_URL}" ${NEW_TAB} aria-label="네이버 톡톡">${ICONS.talk}</a>
         <a href="tel:010-8246-1832" aria-label="전화">${ICONS.phone}</a>
       </div>
-      <button class="top-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="top-menu">${ICONS.menu}</button>`;
+      <button class="top-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="top-menu">${ICONS.menu}<span>메뉴</span></button>`;
 
     const button = header.querySelector('.top-button');
     const setOpen = (open) => {

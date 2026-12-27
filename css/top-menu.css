@@ -22,10 +22,19 @@
 .top svg .fill{fill:currentColor;stroke:none}
 .top svg .dots{stroke:#fff;stroke-width:2.2}
 .top-button{display:none;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
-.top .top-button svg{width:29px;height:29px}
-@media(max-width:1080px){
+.top .top-button svg{width:26px;height:26px}
+@media(min-width:621px) and (max-width:1080px){
+ .top{gap:22px;padding:0 20px}
+ .top nav{gap:17px;font-size:15.5px}
+ .top-logo img{width:44px}
+ .top .top-logo{font-size:11px}
+ .top-logo strong{font-size:17px}
+ .top-social{gap:0}
+}
+@media(min-width:621px) and (max-width:760px){.top-social{display:none}}
+@media(max-width:620px){
  .top{justify-content:center}
- .top-button{display:grid;position:absolute;left:14px}
+ .top-button{display:flex;align-items:center;gap:5px;position:absolute;left:12px;width:auto;padding:0 4px;font:600 15px/1 'Pretendard','Malgun Gothic',sans-serif}
  .top-social{display:none}
  .top nav{display:none;position:absolute;inset:76px 0 auto;flex-direction:column;gap:0;padding:6px 24px 16px;background:#fff;box-shadow:0 12px 24px rgba(47,50,40,.1)}
  .top.is-open nav{display:flex}
