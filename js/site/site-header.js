@@ -56,12 +56,6 @@ function renderHeader(header) {
           </div>
         </div>
         <div class="nav-actions">
-          <div class="nav-utilities" aria-label="회원 메뉴">
-            <a class="nav-quiet-link" href="./auth.html?mode=signup" data-signup-link>회원가입</a>
-            <a class="nav-quiet-link" href="./auth.html" data-account-link>로그인</a>
-            <button class="nav-quiet-link nav-logout-button" type="button" data-logout-link hidden>로그아웃</button>
-            <a class="nav-quiet-link" href="./mypage.html" data-mypage-link hidden>마이페이지</a>
-          </div>
           <div class="header-actions">
             <a class="header-phone-action" href="tel:010-8246-1832">지금 바로 상담</a>
             <a class="header-booking-action" href="${TALK_URL}" target="_blank" rel="noopener noreferrer">톡톡 상담</a>
