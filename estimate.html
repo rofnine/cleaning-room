@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="./css/home-new.css?v=20261227-6">
-    <link rel="stylesheet" href="./css/top-menu.css?v=20261227-5">
-    <link rel="stylesheet" href="./css/estimate.css?v=20261227-2">
+    <link rel="stylesheet" href="./css/top-menu.css?v=20261227-6">
+    <link rel="stylesheet" href="./css/estimate.css?v=20261227-3">
 </head>
 <body>
     <header class="top" data-site-header data-current-page="estimate"></header>
@@ -20,8 +20,9 @@
 
         <section class="est-form">
             <h2>무료 견적 받기</h2>
-            <p class="sub">내용을 적은 뒤 문자나 톡톡으로 보내주세요</p>
-            <form data-estimate>
+            <p class="sub" data-sub>내용을 적은 뒤 문자나 톡톡으로 보내주세요</p>
+            <!-- data-endpoint: 구글 웹 앱 주소. 비어 있으면 손님이 문자나 톡톡으로 직접 보낸다. -->
+            <form data-estimate data-endpoint="">
             <div class="field"><label for="name">이름 <b>*</b></label><input id="name" name="name" autocomplete="name" maxlength="30" required></div>
             <div class="field"><label for="address">주소 <b>*</b></label><input id="address" name="address" placeholder="예: 천안시 서북구 불당동, 아파트 이름" autocomplete="street-address" maxlength="100" required><small>동·호수는 예약이 정해진 뒤에 알려주셔도 됩니다.</small></div>
             <div class="field"><label for="phone">연락처 <b>*</b></label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" pattern="[0-9 \-]{9,14}" title="숫자로 전화번호를 적어주세요" required></div>
@@ -31,10 +32,19 @@
             <div class="field"><label for="rooms">방 / 화장실 / 베란다 수</label><input id="rooms" name="rooms" placeholder="예: 방 3, 화장실 2, 베란다 2" maxlength="60"></div>
             <div class="field"><label for="house">주택유형 <b>*</b></label><select id="house" name="house" required><option value="">선택하세요.</option><option>아파트</option><option>빌라</option><option>원룸</option><option>1.5룸·복층</option><option>주택</option><option>사무실·상가</option><option>기타</option></select></div>
             <div class="field"><label for="memo">특별 요청사항</label><textarea id="memo" name="memo" rows="3" maxlength="500" placeholder="곰팡이, 스티커 자국처럼 신경 쓰이는 곳을 적어주세요"></textarea></div>
+            <div class="est-trap" aria-hidden="true"><label>홈페이지<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="est-agree" data-agree hidden>
+                <label><input type="checkbox" name="agree" value="yes"><span>개인정보 수집·이용에 동의합니다 <b>*</b></span></label>
+                <p>항목: 이름, 연락처, 주소, 집 정보, 요청사항<br>목적: 견적 안내와 상담<br>보관: 접수일부터 6개월, 구글 메일과 시트에 보관한 뒤 삭제<br>동의하지 않으셔도 되며, 이때는 전화나 톡톡으로 문의해 주세요.</p>
+            </div>
             <button class="pill" type="submit">문의하기</button>
             </form>
+            <div class="est-send" data-done hidden tabindex="-1">
+                <h3>문의가 접수되었습니다</h3>
+                <p>확인하고 적어주신 번호로 연락드리겠습니다.<br>급하시면 010-8246-1832로 전화해 주세요.</p>
+            </div>
             <div class="est-send" data-send hidden tabindex="-1">
-                <h3>아직 전송 전입니다</h3>
+                <h3 data-send-title>아직 전송 전입니다</h3>
                 <p data-guide></p>
                 <textarea data-message rows="11" readonly aria-label="보낼 문의 내용"></textarea>
                 <div>
@@ -69,7 +79,7 @@
         <a href="tel:010-8246-1832"><i class="ph-fill ph-phone" aria-hidden="true"></i>전화상담</a>
     </nav>
 
-    <script src="./js/site/site-header.js?v=20261227-10"></script>
-    <script src="./js/pages/estimate.js?v=20261227-2"></script>
+    <script src="./js/site/site-header.js?v=20261227-11"></script>
+    <script src="./js/pages/estimate.js?v=20261227-3"></script>
 </body>
 </html>

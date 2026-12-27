@@ -47,3 +47,10 @@
  .top-logo img{width:44px}
  .top.is-page + main{padding-top:76px}
 }
+.call-box{width:min(90vw,400px);margin:auto;padding:36px 28px 28px;border:0;border-radius:14px;background:#fff;color:#2f3228;font-family:'Pretendard','Malgun Gothic',sans-serif;line-height:1.6;text-align:center}
+.call-box::backdrop{background:rgba(36,40,28,.55)}
+.call-box p{margin:0;color:#666456}.call-box strong{display:block;margin:4px 0 10px;font-size:34px;font-weight:800;color:#5f6b45}
+.call-box div{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.call-box button{min-height:46px;padding:0 24px;border:0;border-radius:23px;background:#5f6b45;color:#fff;font:600 16px 'Pretendard','Malgun Gothic',sans-serif;cursor:pointer}
+.call-box [data-close]{background:#eef1e4;color:#2f3228}
+.call-box button:focus-visible{outline:3px solid #a3672c;outline-offset:3px}

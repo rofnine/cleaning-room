@@ -54,4 +54,28 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   });
+
+  // 전화 버튼: 휴대폰은 바로 전화 화면으로 가고, 전화가 안 되는 PC에서는 번호를 크게 보여준다.
+  const canCall = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)
+    || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  if (!canCall) {
+    const box = document.createElement('dialog');
+    box.className = 'call-box';
+    box.setAttribute('aria-label', '전화상담');
+    box.innerHTML = `<p>전화상담</p><strong>010-8246-1832</strong><p>휴대폰으로 전화해 주세요<br>매일 오전 9시 ~ 오후 9시</p>
+      <div><button type="button" data-copy>번호 복사</button><button type="button" data-close>닫기</button></div>`;
+    document.body.append(box);
+    const copy = box.querySelector('[data-copy]');
+    document.addEventListener('click', (event) => {
+      if (!event.target.closest('a[href^="tel:"]')) return;
+      event.preventDefault();
+      copy.textContent = '번호 복사';
+      box.showModal();
+    });
+    copy.addEventListener('click', () => {
+      window.getSelection().selectAllChildren(box.querySelector('strong'));
+      copy.textContent = document.execCommand('copy') ? '복사했습니다' : '번호를 직접 복사해 주세요';
+    });
+    box.addEventListener('click', (event) => { if (event.target === box || event.target.closest('[data-close]')) box.close(); });
+  }
 }());
