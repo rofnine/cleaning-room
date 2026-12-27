@@ -12,7 +12,6 @@
         ['거주청소', './service-living.html'], ['살균·케어', './service-care.html'],
       ],
     },
-    { id: 'notice', label: '공지사항', href: './notice.html' },
     { id: 'estimate', label: '견적문의', href: './estimate.html' },
   ];
   const svg = (body) => `<svg viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
