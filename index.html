@@ -1,248 +1,108 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>입주청소 전문 | 두껍아 두껍아</title>
-    <meta name="description" content="입주청소, 이사청소, 거주청소까지 생활 공간을 꼼꼼하게 관리하는 친환경 청소 서비스입니다.">
-    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
+    <title>두껍아 두껍아 | 천안·아산 입주청소</title>
+    <meta name="description" content="천안·아산과 충남 지역 입주청소, 이사청소, 거주청소. 실제 작업사례를 확인하고 바로 상담하세요. 010-8246-1832">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="./style.css?v=20260629-back1">
+    <link rel="stylesheet" href="./css/home-new.css?v=20261227-5">
 </head>
 <body>
-    <header class="header site-header-shell" id="header" data-site-header data-current-page="home" data-overlay-header></header>
+    <header class="top" data-top>
+        <a class="logo" href="./index.html"><img src="./logo-mark.png" alt=""><span><strong>두껍아 두껍아</strong>입주청소 전문업체</span></a>
+        <nav id="menu" aria-label="주요 메뉴">
+            <a href="./index.html" aria-current="page">HOME</a>
+            <a href="./cases.html">포트폴리오</a>
+            <a href="./space-detail.html?room=living">청소 서비스</a>
+            <a href="./notice.html">공지사항</a>
+            <a href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer">견적문의</a>
+        </nav>
+        <div class="social"><a href="https://www.instagram.com/real_hoo_ki/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><i class="ph ph-instagram-logo"></i></a><a href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><b>B</b></a><a href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer" aria-label="네이버 톡톡"><i class="ph-fill ph-chat-circle-dots"></i></a><a href="tel:010-8246-1832" aria-label="전화"><i class="ph-fill ph-phone"></i></a></div>
+        <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><i class="ph ph-list"></i></button>
+    </header>
 
-    <section class="hero" id="hero">
-        <div class="hero-bg"></div>
-        <div class="container hero-content">
-            <div class="hero-text-wrapper">
-                <div class="hero-badge">
-                    <i class="ph-fill ph-leaf"></i> 입주청소 전문 &middot; 친환경 청소 &middot; 당일 상담 가능
-                </div>
-                <h1 class="hero-title">
-                    헌 집 줄게<br>
-                    새 집 다오
-                </h1>
-                <p class="hero-desc">
-                    보이지 않는 먼지와 생활 오염까지 꼼꼼하게 관리합니다.<br>
-                    입주 전후, 이사 전후, 거주 중 청소까지 공간에 맞춘 서비스를 제공합니다.
-                </p>
-                <div class="hero-actions">
-                    <a href="tel:010-8246-1832" class="btn-primary btn-large">지금 바로 상담</a>
-                    <a href="./order.html?kind=booking" class="btn-hero-secondary btn-large">희망일정 예약</a>
-                </div>
+    <main>
+        <section class="hero">
+            <div class="hero-photo"></div>
+            <div class="hero-text">
+                <h1>헌 집 줄게<br><em>새 집 다오</em></h1>
+                <p class="hero-name"><span>두껍아 두껍아</span></p>
+                <p class="hero-list">입주청소, 이사청소, 거주청소, 살균 케어</p>
+                <ul id="services">
+                    <li><i class="ph-light ph-house-line" aria-hidden="true"></i>입주청소</li>
+                    <li><i class="ph-light ph-truck" aria-hidden="true"></i>이사청소</li>
+                    <li><i class="ph-light ph-armchair" aria-hidden="true"></i>거주청소</li>
+                    <li><i class="ph-light ph-shield-plus" aria-hidden="true"></i>살균·케어</li>
+                </ul>
+                <a class="pill" href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer">견적문의</a>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="pricing" id="pricing">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">투명하게 확인하는 청소 견적</h2>
-                <p class="section-desc">시중 평균보다 여유 있게 인력과 마감 품질을 반영한 프리미엄 기준입니다.</p>
-            </div>
-            <div class="pricing-grid">
-                <article class="pricing-card">
-                    <p class="pricing-label">STANDARD</p><h3>스탠다드 청소</h3>
-                    <p class="pricing-amount"><strong>평당 15,000원</strong><span>입주청소 기준 · 최소 240,000원</span></p>
-                    <ul><li>천장·벽면 먼지 제거</li><li>바닥·창틀·주방·욕실 기본 세척</li><li>수납장·베란다 기본 관리</li><li>완료 체크</li></ul>
-                </article>
-                <article class="pricing-card premium-card">
-                    <p class="pricing-label">PREMIUM</p><h3>프리미엄 청소</h3>
-                    <p class="pricing-amount"><strong>평당 19,000원</strong><span>입주청소 기준 · 최소 300,000원</span></p>
-                    <ul><li>스탠다드 전체 범위</li><li>미세 분진 반복 제거</li><li>주방·욕실 집중 케어</li><li>마감 사진·관리자 완료 확인</li></ul>
-                </article>
-            </div>
-            <p class="pricing-note">표시 금액은 기본 예상가입니다. 현장 구조와 오염도, 주차, 엘리베이터와 추가 작업에 따라 최종 금액은 관리자 상담 후 달라질 수 있습니다.</p>
-        </div>
-    </section>
+        <section class="values">
+            <h2><em>두껍아 두껍아</em>가 일하는 방식</h2>
+            <p class="sub">새로 들어갈 집을 맡기는 일이라<br>작업 과정까지 숨김없이 보여드립니다.</p>
+            <ol>
+                <li><b>01</b><h3>작업 기록</h3><p>다녀온 현장의 작업 과정을 사진과 함께 블로그에 남깁니다. 맡기기 전에 직접 확인해 보세요.</p><img src="./b1.png" alt="" loading="lazy"></li>
+                <li><b>02</b><h3>공간별 점검</h3><p>거실, 주방, 욕실은 때가 쌓이는 자리가 다릅니다. 공간마다 체크리스트로 확인합니다.</p><img src="./b2.png" alt="" loading="lazy"></li>
+                <li><b>03</b><h3>친환경 세제</h3><p>가족이 바로 생활할 집이라 세제도 공간에 맞춰 가려 씁니다.</p><img src="./b4.png" alt="" loading="lazy"></li>
+                <li><b>04</b><h3>마무리 점검</h3><p>청소를 마친 뒤 빠진 곳이 없는지 다시 둘러보고 작업을 끝냅니다.</p><img src="./b3.png" alt="" loading="lazy"></li>
+            </ol>
+        </section>
 
-    <section class="about" id="about">
-        <div class="container about-container">
-            <div class="about-text">
-                <h2 class="section-title left-align">청소는 맡기고,<br>새 출발만 준비하세요</h2>
-                <p class="section-desc">
-                    입주와 이사의 설렘은 그대로, 번거로운 청소는 두껍아 두껍아가 대신합니다. 공사 먼지부터 생활 오염, 유해 물질까지 꼼꼼하게 케어해 더 안심되는 공간을 만들어드립니다.
-                </p>
-                <a href="#services" class="btn-text">서비스 보기 <i class="ph ph-arrow-right"></i></a>
-            </div>
-            <div class="about-cards">
-                <div class="about-card card-1">
-                    <div class="card-icon"><i class="ph-fill ph-sparkle"></i></div>
-                    <h3>꼼꼼한 디테일 청소</h3>
-                    <p>눈에 잘 보이지 않는 틈새와 모서리까지 세심하게 관리합니다.</p>
-                </div>
-                <div class="about-card card-2">
-                    <div class="card-icon"><i class="ph-fill ph-leaf"></i></div>
-                    <h3>친환경 청소 케어</h3>
-                    <p>생활 공간에 맞는 안전한 방식으로 쾌적한 환경을 만듭니다.</p>
-                </div>
-                <div class="about-card card-3">
-                    <div class="card-icon"><i class="ph-fill ph-shield-check"></i></div>
-                    <h3>믿고 맡기는 서비스</h3>
-                    <p>상담부터 마무리 점검까지 책임감 있게 진행합니다.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        <section class="check">
+            <div><h2>짐이 들어오기 전,<br><em>빈집일 때 한 번 더 봅니다</em></h2>
+            <p>창틀 레일, 수납장 안쪽, 욕실 배수구.<br>짐이 들어오면 손대기 어려운 곳부터 살핍니다.<br>신경 쓰이는 곳이 있으면 미리 말씀해 주세요.</p></div>
+        </section>
 
-    <section class="services" id="services">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">상황에 맞는 청소 서비스</h2>
-                <p class="section-desc">공간과 일정에 맞춰 필요한 청소 솔루션을 제공합니다.</p>
+        <section class="portfolio">
+            <h2>포트폴리오</h2>
+            <p class="sub">직접 다녀온 현장입니다</p>
+            <div class="track" data-track tabindex="0" aria-label="작업사례, 옆으로 넘겨 보기">
+                <a class="slide" href="https://blog.naver.com/rofnine/224325783450" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/taean-country-house.jpg" alt=""><strong>태안 전원주택</strong><span>충남 태안</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224319732113" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/jincheon-34.jpg" alt=""><strong>충북혁신리슈빌 · 동일하이빌</strong><span>충북 진천 34평 · 34평</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224314989117" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/yesan-33-16.jpg" alt=""><strong>세광엔리치 · 오성그린임대</strong><span>충남 예산 33평 · 16평</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224308432441" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/daejeon-doan-34.jpg" alt=""><strong>도안트리플시티 5단지</strong><span>대전 유성구 34평</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224303236041" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/wonju-danyang.jpg" alt=""><strong>동문디이스트 · 일반주택</strong><span>원주 31평 · 단양 투룸</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224303183230" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/cheonan-citypradium-24.gif" alt=""><strong>시티프라디움 4차</strong><span>천안 불당동 24평</span><em>MORE</em></a>
+                <a class="slide" href="https://blog.naver.com/rofnine/224302006841" target="_blank" rel="noopener noreferrer"><img src="./assets/blog/dangjin-cheonan.jpg" alt=""><strong>호반써밋 · 코오롱하늘채</strong><span>당진 34평 · 천안 24평</span><em>MORE</em></a>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon"><i class="ph-light ph-house"></i></div>
-                    <h3>입주 청소</h3>
-                    <p>새집 먼지와 잔여 오염을<br>꼼꼼하게 정리합니다.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="ph-light ph-truck"></i></div>
-                    <h3>이사 청소</h3>
-                    <p>이사 전후 빈 공간을<br>쾌적하게 준비합니다.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="ph-light ph-armchair"></i></div>
-                    <h3>거주 청소</h3>
-                    <p>생활 중 쌓인 오염을<br>공간별로 관리합니다.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="ph-light ph-shield-plus"></i></div>
-                    <h3>살균 / 케어</h3>
-                    <p>위생이 필요한 구역을<br>더 세심하게 케어합니다.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="gallery" id="gallery">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">공간별 청소 관리</h2>
-                <p class="section-desc">거실부터 주방, 욕실까지 생활 공간 곳곳을 세심하게 관리합니다. 각 사진을 누르면 공간별 상세 안내가 새 탭으로 열립니다.</p>
-            </div>
-            <div class="gallery-grid" data-room-gallery>
-                <a class="gallery-item large" href="./space-detail.html?room=living" target="_blank" rel="noopener">
-                    <div class="img-wrapper"><div class="img-bg" id="gallery-living"></div></div>
-                    <div class="gallery-info">
-                        <h3>거실 청소</h3>
-                        <p>바닥, 창가, 벽면까지 환하고 쾌적하게 관리합니다.</p>
-                    </div>
-                </a>
-                <a class="gallery-item" href="./space-detail.html?room=kitchen" target="_blank" rel="noopener">
-                    <div class="img-wrapper"><div class="img-bg" id="gallery-kitchen"></div></div>
-                    <div class="gallery-info">
-                        <h3>주방 청소</h3>
-                        <p>기름때와 물때가 쌓이기 쉬운 주방을 세심하게 정리합니다.</p>
-                    </div>
-                </a>
-                <a class="gallery-item" href="./space-detail.html?room=bathroom" target="_blank" rel="noopener">
-                    <div class="img-wrapper"><div class="img-bg" id="gallery-bathroom"></div></div>
-                    <div class="gallery-info">
-                        <h3>욕실 청소</h3>
-                        <p>수전, 세면대, 타일 주변까지 위생적으로 관리합니다.</p>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
+        <section class="places">
+            <h2>FIELD</h2>
+            <p class="lead">천안·아산에서 충남, 인근 지역까지</p>
+            <p class="sub">다녀온 아파트와 주택의 작업 과정을<br>블로그에 꾸준히 기록하고 있습니다.</p>
+            <ul><li>시티프라디움<span>천안 불당동</span></li><li>코오롱하늘채<span>천안 청당동</span></li><li>호반써밋<span>당진</span></li><li>도안트리플시티<span>대전 유성구</span></li></ul>
+            <a class="pill" href="./cases.html">더보기</a>
+        </section>
 
-    <section class="advantages">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">두껍아 두껍아의 기준</h2>
-                <p class="section-desc">겉만 깨끗한 청소가 아니라, 고객이 안심하고 생활할 수 있는 공간을 만드는 것이 목표입니다.</p>
+        <section class="promise">
+            <h2>약속드립니다</h2>
+            <p class="sub">상담부터 마무리 점검까지 책임감 있게 진행합니다<br>공간에 맞는 친환경 세제를 사용합니다</p>
+            <div class="promise-grid">
+                <div class="p1"><i class="ph-light ph-phone-call" aria-hidden="true"></i><h3>빠른 상담</h3><p>매일 오전 9시부터 오후 9시까지<br>전화와 톡톡으로 상담합니다.</p></div>
+                <div class="p2"><h3>공간별 체크리스트</h3><p>거실, 주방, 욕실을 순서대로</p><img src="./assets/guides/kitchen-room-care-guide.png" alt="주방 청소 관리 안내표" loading="lazy"></div>
+                <div class="p3"><i class="ph-light ph-plant" aria-hidden="true"></i><h3>친환경 세제</h3><p>생활할 공간에 맞춰<br>세제를 가려 씁니다.</p></div>
             </div>
-            <div class="advantages-grid">
-                <div class="advantage-item"><i class="ph-fill ph-drop"></i><h4>친환경 세제 사용</h4></div>
-                <div class="advantage-item"><i class="ph-fill ph-wrench"></i><h4>전문 장비 관리</h4></div>
-                <div class="advantage-item"><i class="ph-fill ph-list-checks"></i><h4>공간별 체크리스트</h4></div>
-                <div class="advantage-item"><i class="ph-fill ph-users-three"></i><h4>숙련된 청소 인력</h4></div>
-                <div class="advantage-item"><i class="ph-fill ph-calendar-check"></i><h4>일정 맞춤 상담</h4></div>
-                <div class="advantage-item"><i class="ph-fill ph-thumbs-up"></i><h4>마무리 점검</h4></div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="process" id="process">
-        <div class="container">
-            <div class="section-header center">
-                <h2 class="section-title">진행 과정</h2>
-                <p class="section-desc">상담부터 청소 완료까지 쉽고 빠르게 진행됩니다.</p>
-            </div>
-            <div class="process-steps">
-                <div class="step"><div class="step-icon"><i class="ph ph-chat-circle-text"></i></div><h4>1. 상담 문의</h4></div>
-                <div class="step-arrow"><i class="ph ph-caret-right"></i></div>
-                <div class="step"><div class="step-icon"><i class="ph ph-calculator"></i></div><h4>2. 견적 안내</h4></div>
-                <div class="step-arrow"><i class="ph ph-caret-right"></i></div>
-                <div class="step"><div class="step-icon"><i class="ph ph-calendar-plus"></i></div><h4>3. 일정 예약</h4></div>
-                <div class="step-arrow"><i class="ph ph-caret-right"></i></div>
-                <div class="step"><div class="step-icon"><i class="ph ph-broom"></i></div><h4>4. 전문 청소</h4></div>
-                <div class="step-arrow"><i class="ph ph-caret-right"></i></div>
-                <div class="step"><div class="step-icon"><i class="ph ph-check-circle"></i></div><h4>5. 완료 점검</h4></div>
-            </div>
-        </div>
-    </section>
+        <section class="banner"><p>새 집에서 맞는 첫날,<br>두껍아 두껍아가 먼저 다녀가겠습니다.</p></section>
+    </main>
 
-    <section class="reviews" id="reviews">
-        <div class="reviews-bg"></div>
-        <div class="container reviews-container">
-            <h2 class="section-title text-white center">고객이 남긴 후기</h2>
-            <div class="reviews-grid">
-                <div class="review-card"><div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div><p class="review-text">"입주 전에 걱정이 많았는데 바닥과 창틀까지 깨끗하게 정리해주셔서 만족했습니다."</p><p class="review-author">- 김OO 고객님</p></div>
-                <div class="review-card"><div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div><p class="review-text">"주방과 욕실이 특히 만족스러웠어요. 꼼꼼하게 청소해주셔서 믿음이 갔습니다."</p><p class="review-author">- 박OO 고객님</p></div>
-                <div class="review-card"><div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div><p class="review-text">"상담도 빠르고 일정 조율도 편했습니다. 다음에도 다시 맡기고 싶어요."</p><p class="review-author">- 이OO 고객님</p></div>
-            </div>
-        </div>
-    </section>
-
-    <section class="blog-section" id="blog">
-        <div class="container">
-            <div class="section-header center"><p class="blog-kicker">NAVER FIELD NOTES</p><h2 class="section-title">네이버 블로그 현장기록</h2><p class="section-desc">천안·아산과 충남 지역에서 진행한 입주청소 이야기를 자동으로 불러옵니다.</p></div>
-            <div class="blog-grid" data-blog-posts>
-                <a class="blog-card" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer"><div><p class="blog-meta">최근 현장 기록</p><h3>두껍아 두껍아 네이버 블로그</h3><p>청소 전후 사진과 자세한 작업 과정을 블로그에서 확인하세요.</p></div></a>
-                <a class="blog-card" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer"><div><p class="blog-meta">충남 입주청소</p><h3>공간별 꼼꼼한 청소 과정</h3><p>주방, 욕실, 창틀까지 실제 현장 중심으로 기록합니다.</p></div></a>
-                <a class="blog-card" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer"><div><p class="blog-meta">상담 전 참고</p><h3>우리 집과 비슷한 현장을 찾아보세요</h3><p>평수와 오염도에 따른 작업 사례를 확인할 수 있습니다.</p></div></a>
-            </div>
-            <div class="blog-more"><a class="btn-primary" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer">블로그에서 더 많은 현장 보기</a></div>
-        </div>
-    </section>
-
-    <section class="cta-banner" id="contact">
-        <div class="container cta-container">
-            <h2 class="cta-title">새로운 시작을 위한 공간,<br>지금 바로 상담해보세요</h2>
-            <p class="cta-desc">입주 전후, 이사 전후, 거주 중 청소까지 상황에 맞는 맞춤 서비스를 제공합니다.</p>
-            <a href="tel:010-8246-1832" class="btn-primary btn-huge">전화 상담하기 <i class="ph-bold ph-arrow-right"></i></a>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container footer-container">
-            <div class="footer-brand">
-                <div class="logo">
-                    <img class="site-logo-image" src="./logo-mark.png" alt="두껍아 두껍아 입주청소 로고">
-                    <span class="logo-text">두껍아 두껍아</span>
-                </div>
-                <p class="footer-desc">고객이 안심하고 생활할 수 있는 깨끗한 공간을 만들어드립니다.</p>
-                <div class="social-links">
-                    <a class="naver-blog-link" href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer" aria-label="Naver Blog"><i class="ph-fill ph-chat-circle-dots"></i><span>작업 블로그</span></a>
-                </div>
-            </div>
-            <div class="footer-info">
-                <div class="info-item"><i class="ph ph-phone"></i><div><strong>상담 문의</strong><p>010-8246-1832</p></div></div>
-                <div class="info-item"><i class="ph ph-clock"></i><div><strong>운영 시간</strong><p>AM 09:00 - PM 09:00</p></div></div>
-                <div class="info-item"><i class="ph ph-map-pin"></i><div><strong>서비스 지역</strong><p>입주청소 상담 후 안내</p></div></div>
-            </div>
-        </div>
-        <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2026 두껍아 두껍아 All rights reserved.</p><a class="footer-admin-link" href="./auth.html?next=admin.html">관리자 로그인</a></div></div>
+    <footer>
+        <div class="social"><a href="https://www.instagram.com/real_hoo_ki/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><i class="ph ph-instagram-logo"></i></a><a href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><b>B</b></a><a href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer" aria-label="네이버 톡톡"><i class="ph-fill ph-chat-circle-dots"></i></a><a href="tel:010-8246-1832" aria-label="전화"><i class="ph-fill ph-phone"></i></a></div>
+        <p class="foot-links"><a href="./notice.html">공지사항</a><a href="./faq.html">자주 묻는 질문</a><a href="./auth.html">로그인</a><a href="./auth.html?next=admin.html">관리자</a></p>
+        <p>상호: 두껍아 두껍아 | 전화: 010-8246-1832 | 상담 시간: 오전 9시 ~ 오후 9시</p>
+        <p>&copy; 2026 두껍아 두껍아</p>
     </footer>
 
-    <script src="./js/config.js?v=20260623-live1"></script>
-    <script type="module" src="./js/site/site-header.js?v=20260629-header5"></script>
-    <script type="module" src="./js/pages/home-account.js?v=20260624-account1"></script>
-    <script type="module" src="./js/pages/blog-section.js"></script>
-    <script src="./script.js?v=20260705-motion1"></script>
+    <nav class="float" aria-label="빠른 상담">
+        <a class="talk" href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i>톡톡문의</a>
+        <a href="tel:010-8246-1832"><i class="ph-fill ph-phone" aria-hidden="true"></i>전화상담</a>
+    </nav>
+
+    <script src="./js/pages/home-new.js?v=20261227-3"></script>
 </body>
 </html>

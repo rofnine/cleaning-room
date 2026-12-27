@@ -1,6 +1,8 @@
+// 예약 서버가 복구되면 아래 버튼을 './order.html?kind=booking' (희망일정 예약)으로 되돌린다.
+const TALK_URL = 'https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen';
+
 const NAV_ITEMS = Object.freeze([
   { id: 'services', label: '청소 서비스', href: './index.html#services' },
-  { id: 'pricing', label: '가격 안내', href: './pricing.html' },
   { id: 'cases', label: '작업사례', href: './cases.html' },
 ]);
 
@@ -62,7 +64,7 @@ function renderHeader(header) {
           </div>
           <div class="header-actions">
             <a class="header-phone-action" href="tel:010-8246-1832">지금 바로 상담</a>
-            <a class="header-booking-action" href="./order.html?kind=booking">희망일정 예약</a>
+            <a class="header-booking-action" href="${TALK_URL}" target="_blank" rel="noopener noreferrer">톡톡 상담</a>
           </div>
         </div>
       </nav>
