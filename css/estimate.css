@@ -1,0 +1,20 @@
+/* estimate.html(견적문의) 전용. 공통 모양은 home-new.css */
+[hidden]{display:none!important}
+.est-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:566px;padding:110px 24px 40px;text-align:center;background:radial-gradient(ellipse 45% 55% at 50% 55%,rgba(255,253,248,.88),rgba(255,253,248,.25)),linear-gradient(rgba(255,253,248,.85),rgba(255,253,248,0) 30%),url('../a1.png') center 60%/cover}
+.est-hero h1{font-size:clamp(2.1rem,3.4vw,2.7rem);font-weight:800;letter-spacing:-.03em}.est-hero p{margin-top:8px;font-size:1.08rem;font-weight:600}
+.est-quote{padding:48px 24px 0;text-align:center;font-size:1.35rem;font-weight:700;color:var(--olive)}
+.est-form{width:min(100% - 40px,730px);margin:0 auto;padding:84px 0 40px}
+form{margin-top:44px}.field{margin-bottom:28px}
+.field label{display:block;margin-bottom:10px;font-weight:700}.field label b{color:#a3472c}.field small{display:block;margin-top:6px;font-size:.88rem;color:var(--soft)}
+.field :is(input,select,textarea),.est-send textarea{display:block;width:100%;min-height:48px;padding:11px 14px;border:1px solid #8c8a7a;border-radius:4px;background:#fff;font:inherit;color:var(--ink)}
+.field select{width:auto;min-width:170px}.field textarea,.est-send textarea{resize:vertical}
+.field ::placeholder{color:#77756a}
+.field :is(input,select,textarea):focus,.est-send textarea:focus{outline:2px solid var(--olive);outline-offset:1px}
+form .pill{display:block;min-width:180px;margin:40px auto 0;border:0;font:inherit;font-weight:600;cursor:pointer}
+.est-send{margin-top:44px;scroll-margin-top:100px;padding:32px 28px;background:var(--leaf);text-align:center;outline:0}.est-send h3{font-size:1.4rem}.est-send textarea{margin:20px 0}
+.est-send div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.est-send button{padding:12px 20px;border:0;background:none;font:inherit;font-weight:600;color:var(--deep);text-decoration:underline;cursor:pointer}
+.est-status{min-height:1.6em;margin-top:12px;font-weight:600;color:var(--deep)}
+.est-info{width:min(100% - 40px,730px);margin:0 auto;padding:48px 0 100px;border-top:1px solid #e4e0d3}
+.est-info h3{font-size:1.1rem;color:var(--olive)}.est-info h2{margin-top:64px;text-align:left;font-size:clamp(1.45rem,2.6vw,1.8rem)}
+.est-phone{display:block;width:max-content;margin:4px 0 22px;font-size:1.6rem;font-weight:700;color:var(--olive)}.est-info .pill+h3{margin-top:44px}
+@media(max-width:760px){.est-hero{min-height:400px}.est-form{padding-top:60px}.est-send{padding:26px 18px}.est-send .pill{width:100%}.field select{width:100%}}

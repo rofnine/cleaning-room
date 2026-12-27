@@ -1,0 +1,40 @@
+/* 모든 페이지가 함께 쓰는 메뉴바. 내용은 js/site/site-header.js */
+.top,.top *{box-sizing:border-box}
+.top{position:fixed;inset:0 0 auto;z-index:100;display:flex;align-items:center;gap:clamp(20px,3.2vw,52px);height:92px;margin:0;padding:0 clamp(20px,5.5vw,96px);font-family:'Pretendard','Malgun Gothic',sans-serif;line-height:1.6;letter-spacing:normal;color:#2f3228;transition:background-color .25s,height .25s}
+.top a{color:inherit;text-decoration:none}
+.top.is-page,.top.is-solid,.top.is-open{background:#fff;box-shadow:0 1px 0 rgba(47,50,40,.08)}
+.top.is-solid,.top.is-open{height:76px}
+.top.is-page + main{padding-top:92px}
+.top a:focus-visible,.top button:focus-visible{outline:3px solid #a3672c;outline-offset:3px}
+.top .top-logo{display:flex;align-items:center;gap:10px;font-size:12.5px;line-height:1.35;color:#666456;white-space:nowrap}
+.top-logo img{display:block;width:52px;height:auto}
+.top-logo strong{display:block;font-size:19px;font-weight:800;color:#2f3228}
+.top nav{display:flex;gap:clamp(16px,2.4vw,36px);font-size:16.6px;font-weight:600;white-space:nowrap}
+.top nav a:hover,.top nav a[aria-current],.top-social a:hover{color:#5f6b45}
+.top-group{position:relative}
+.top-sub{position:absolute;top:100%;left:50%;visibility:hidden;opacity:0;min-width:138px;padding:10px 0;background:#fff;box-shadow:0 8px 24px rgba(47,50,40,.14);transform:translateX(-50%);transition:opacity .15s}
+.top-group:hover .top-sub,.top-group:focus-within .top-sub{visibility:visible;opacity:1}
+.top .top-sub a{display:block;padding:8px 20px;font-size:15px;text-align:center}
+.top-social{display:flex;gap:6px;margin-left:auto}
+.top-social a{display:grid;place-items:center;width:34px;height:34px}
+.top-social b{font-size:20px;font-weight:900}
+.top svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.top svg .fill{fill:currentColor;stroke:none}
+.top svg .dots{stroke:#fff;stroke-width:2.2}
+.top-button{display:none;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.top .top-button svg{width:29px;height:29px}
+@media(max-width:1080px){
+ .top{justify-content:center}
+ .top-button{display:grid;position:absolute;left:14px}
+ .top-social{display:none}
+ .top nav{display:none;position:absolute;inset:76px 0 auto;flex-direction:column;gap:0;padding:6px 24px 16px;background:#fff;box-shadow:0 12px 24px rgba(47,50,40,.1)}
+ .top.is-open nav{display:flex}
+ .top nav a{display:block;padding:13px 0}
+ .top-sub{position:static;visibility:visible;opacity:1;padding:0 0 8px 16px;box-shadow:none;transform:none}
+ .top .top-sub a{padding:8px 0;text-align:left}
+}
+@media(max-width:760px){
+ .top{height:76px}
+ .top-logo img{width:44px}
+ .top.is-page + main{padding-top:76px}
+}

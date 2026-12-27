@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>견적문의 | 두껍아 두껍아</title>
+    <meta name="description" content="천안·아산 입주청소, 이사청소, 거주청소 무료 견적문의. 문자, 톡톡, 전화로 상담합니다.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./css/home-new.css?v=20261227-6">
+    <link rel="stylesheet" href="./css/top-menu.css?v=20261227-2">
+    <link rel="stylesheet" href="./css/estimate.css?v=20261227-2">
+</head>
+<body>
+    <header class="top" data-site-header data-current-page="estimate"></header>
+
+    <main>
+        <section class="est-hero"><h1>견적문의</h1><p>집 상태를 알려주시면 확인하고 답해 드립니다.</p></section>
+        <p class="est-quote">이사 준비로 바쁘시죠, 청소는 맡겨두세요</p>
+
+        <section class="est-form">
+            <h2>무료 견적 받기</h2>
+            <p class="sub">내용을 적은 뒤 문자나 톡톡으로 보내주세요</p>
+            <form data-estimate>
+            <div class="field"><label for="name">이름 <b>*</b></label><input id="name" name="name" autocomplete="name" maxlength="30" required></div>
+            <div class="field"><label for="address">주소 <b>*</b></label><input id="address" name="address" placeholder="예: 천안시 서북구 불당동, 아파트 이름" autocomplete="street-address" maxlength="100" required><small>동·호수는 예약이 정해진 뒤에 알려주셔도 됩니다.</small></div>
+            <div class="field"><label for="phone">연락처 <b>*</b></label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" pattern="[0-9 \-]{9,14}" title="숫자로 전화번호를 적어주세요" required></div>
+            <div class="field"><label for="date">청소 희망 날짜 <b>*</b></label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="service">희망 서비스</label><select id="service" name="service"><option value="">선택하세요.</option><option>입주청소</option><option>이사청소</option><option>거주청소</option><option>살균·케어</option><option>상담 후 결정</option></select></div>
+            <div class="field"><label for="size">공급평수 <b>*</b></label><input id="size" name="size" placeholder="예: 34평 (모르시면 전용 평수도 괜찮아요)" maxlength="40" required></div>
+            <div class="field"><label for="rooms">방 / 화장실 / 베란다 수</label><input id="rooms" name="rooms" placeholder="예: 방 3, 화장실 2, 베란다 2" maxlength="60"></div>
+            <div class="field"><label for="house">주택유형 <b>*</b></label><select id="house" name="house" required><option value="">선택하세요.</option><option>아파트</option><option>빌라</option><option>원룸</option><option>1.5룸·복층</option><option>주택</option><option>사무실·상가</option><option>기타</option></select></div>
+            <div class="field"><label for="memo">특별 요청사항</label><textarea id="memo" name="memo" rows="3" maxlength="500" placeholder="곰팡이, 스티커 자국처럼 신경 쓰이는 곳을 적어주세요"></textarea></div>
+            <button class="pill" type="submit">문의하기</button>
+            </form>
+            <div class="est-send" data-send hidden tabindex="-1">
+                <h3>아직 전송 전입니다</h3>
+                <p data-guide></p>
+                <textarea data-message rows="11" readonly aria-label="보낼 문의 내용"></textarea>
+                <div>
+                    <a class="pill" data-sms href="sms:010-8246-1832">문자로 보내기</a>
+                    <a class="pill" data-talk href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer">내용 복사하고 톡톡 열기</a>
+                    <button type="button" data-edit>내용 고치기</button>
+                </div>
+                <p class="est-status" data-status role="status"></p>
+            </div>
+        </section>
+
+        <section class="est-info">
+            <h3>서비스 지역</h3>
+            <p>천안·아산을 중심으로 충남과 인근 지역까지 갑니다.<br>다른 지역은 문의해 주세요.</p>
+            <h2>급하시면 전화가 가장 빠릅니다</h2>
+            <a class="est-phone" href="tel:010-8246-1832">010-8246-1832</a>
+            <a class="pill" href="tel:010-8246-1832">전화 상담 받기</a>
+            <h3>상담 시간</h3>
+            <p>매일 오전 9시 ~ 오후 9시</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social"><a href="https://www.instagram.com/real_hoo_ki/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><i class="ph ph-instagram-logo"></i></a><a href="https://blog.naver.com/rofnine" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><b>B</b></a><a href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer" aria-label="네이버 톡톡"><i class="ph-fill ph-chat-circle-dots"></i></a><a href="tel:010-8246-1832" aria-label="전화"><i class="ph-fill ph-phone"></i></a></div>
+        <p class="foot-links"><a href="./notice.html">공지사항</a><a href="./faq.html">자주 묻는 질문</a></p>
+        <p>상호: 두껍아 두껍아 | 전화: 010-8246-1832 | 상담 시간: 오전 9시 ~ 오후 9시</p>
+        <p>&copy; 2026 두껍아 두껍아</p>
+    </footer>
+
+    <nav class="float" aria-label="빠른 상담">
+        <a class="talk" href="https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen" target="_blank" rel="noopener noreferrer"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i>톡톡문의</a>
+        <a href="tel:010-8246-1832"><i class="ph-fill ph-phone" aria-hidden="true"></i>전화상담</a>
+    </nav>
+
+    <script src="./js/site/site-header.js?v=20261227-7"></script>
+    <script src="./js/pages/estimate.js?v=20261227-2"></script>
+</body>
+</html>

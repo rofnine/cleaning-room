@@ -1,127 +1,58 @@
-// 예약 서버가 복구되면 아래 버튼을 './order.html?kind=booking' (희망일정 예약)으로 되돌린다.
-const TALK_URL = 'https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen';
-
-const NAV_ITEMS = Object.freeze([
-  { id: 'services', label: '청소 서비스', href: './index.html#services' },
-  { id: 'cases', label: '작업사례', href: './cases.html' },
-]);
-
-const COMMUNITY_ITEMS = Object.freeze([
-  { id: 'notice', label: '공지사항', href: './notice.html' },
-  { id: 'faq', label: '자주 묻는 질문', href: './faq.html' },
-  { id: 'inquiry', label: '문의', href: './inquiry.html' },
-]);
-
-function currentAttribute(active, id) {
-  return active === id ? ' aria-current="page"' : '';
-}
-
-function pageFromPath(pathname) {
-  const name = String(pathname || '').split('/').pop() || 'index.html';
-  return ({
-    'pricing.html': 'pricing',
-    'order.html': 'booking',
-    'cases.html': 'cases',
-    'inquiry.html': 'inquiry',
-    'notice.html': 'notice',
-    'faq.html': 'faq',
-    'mypage.html': 'mypage',
-  })[name] || 'home';
-}
-
-function renderHeader(header) {
-  const active = header.dataset.currentPage || pageFromPath(location.pathname);
-  const communityActive = COMMUNITY_ITEMS.some((item) => item.id === active);
-  const primaryLinks = NAV_ITEMS.map((item) => (
-    `<a class="site-nav-link" href="${item.href}"${currentAttribute(active, item.id)}>${item.label}</a>`
-  )).join('');
-  const communityLinks = COMMUNITY_ITEMS.map((item) => (
-    `<a href="${item.href}"${currentAttribute(active, item.id)}>${item.label}<span aria-hidden="true"></span></a>`
-  )).join('');
-
-  header.innerHTML = `
-    <div class="container header-container">
-      <a href="./index.html" class="logo site-logo" aria-label="두껍아 두껍아 홈으로 이동">
-        <img class="site-logo-image" src="./logo-mark.png" alt="두껍아 두껍아 입주청소 로고">
-        <span class="logo-text">두껍아 두껍아</span>
-      </a>
-      <nav class="nav" aria-label="주요 메뉴" data-mobile-nav>
-        <div class="nav-primary">
-          ${primaryLinks}
-          <div class="community-nav">
-            <button type="button" class="site-nav-link community-trigger" data-community-trigger aria-expanded="false"${communityActive ? ' aria-current="page"' : ''}>
-              COMMUNITY <span class="community-caret" aria-hidden="true"></span>
-            </button>
-            <div class="community-menu" data-community-menu hidden>${communityLinks}</div>
-          </div>
-        </div>
-        <div class="nav-actions">
-          <div class="header-actions">
-            <a class="header-phone-action" href="tel:010-8246-1832">지금 바로 상담</a>
-            <a class="header-booking-action" href="${TALK_URL}" target="_blank" rel="noopener noreferrer">톡톡 상담</a>
-          </div>
-        </div>
-      </nav>
-      <button class="mobile-menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" data-mobile-menu>
-        <span></span><span></span><span></span>
-      </button>
-    </div>`;
-}
-
-function initHeader(header) {
-  renderHeader(header);
-  document.dispatchEvent(new CustomEvent('site-header-rendered'));
-  const menuButton = header.querySelector('[data-mobile-menu]');
-  const mobileNav = header.querySelector('[data-mobile-nav]');
-  const communityTrigger = header.querySelector('[data-community-trigger]');
-  const communityMenu = header.querySelector('[data-community-menu]');
-  const communityNav = communityTrigger.closest('.community-nav');
-  const isOverlayHeader = header.dataset.overlayHeader !== undefined;
-
-  const setMobileOpen = (open) => {
-    mobileNav.classList.toggle('is-open', open);
-    menuButton.classList.toggle('is-open', open);
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
-  };
-  const setCommunityOpen = (open) => {
-    communityMenu.hidden = !open;
-    communityTrigger.setAttribute('aria-expanded', String(open));
-    communityNav.classList.toggle('is-open', open);
-  };
-  const updateHeaderTone = () => {
-    if (isOverlayHeader) header.classList.toggle('scrolled', window.scrollY > 24);
+// 모든 페이지가 함께 쓰는 메뉴바. 메뉴를 바꿀 때는 이 파일만 고치면 된다. 모양은 css/top-menu.css.
+(function () {
+  const TALK_URL = 'https://talk.naver.com/ct/w8f2mbx?frm=pblog#nafullscreen';
+  const NEW_TAB = 'target="_blank" rel="noopener noreferrer"';
+  const NAV_ITEMS = [
+    { id: 'home', label: 'HOME', href: './index.html' },
+    { id: 'cases', label: '포트폴리오', href: './cases.html' },
+    {
+      id: 'services', label: '청소 서비스', href: './services.html',
+      children: [
+        ['입주청소', './service-move-in.html'], ['이사청소', './service-move-out.html'],
+        ['거주청소', './service-living.html'], ['살균·케어', './service-care.html'],
+      ],
+    },
+    { id: 'notice', label: '공지사항', href: './notice.html' },
+    { id: 'estimate', label: '견적문의', href: './estimate.html' },
+  ];
+  const svg = (body) => `<svg viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
+  const ICONS = {
+    menu: svg('<path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/>'),
+    instagram: svg('<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="16.8" cy="7.2" r=".6"/>'),
+    talk: svg('<path class="fill" d="M12 3a9 9 0 0 0-7.9 13.3L3 21l4.700-1.100A9 9 0 1 0 12 3Z"/><path class="dots" d="M8 12h.01M12 12h.01M16 12h.01"/>'),
+    phone: svg('<path class="fill" d="M8.300 3.500 10.200 8 8 9.900a12.500 12.500 0 0 0 6.100 6.100L16 13.800l4.500 1.900v3.300a1.700 1.700 0 0 1-1.900 1.600A16.300 16.300 0 0 1 3.400 5.400 1.700 1.700 0 0 1 5 3.500Z"/>'),
   };
 
-  menuButton.addEventListener('click', () => setMobileOpen(menuButton.getAttribute('aria-expanded') !== 'true'));
-  mobileNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMobileOpen(false)));
-  communityTrigger.addEventListener('click', () => {
-    const desktop = window.matchMedia('(min-width: 901px)').matches;
-    setCommunityOpen(desktop ? true : communityTrigger.getAttribute('aria-expanded') !== 'true');
-  });
-  communityNav.addEventListener('pointerenter', () => {
-    if (window.matchMedia('(min-width: 901px)').matches) setCommunityOpen(true);
-  });
-  communityNav.addEventListener('pointerleave', () => {
-    if (window.matchMedia('(min-width: 901px)').matches) setCommunityOpen(false);
-  });
-  communityNav.addEventListener('focusin', () => setCommunityOpen(true));
-  communityNav.addEventListener('focusout', (event) => {
-    if (!communityNav.contains(event.relatedTarget)) setCommunityOpen(false);
-  });
-  document.addEventListener('click', (event) => {
-    if (!communityNav.contains(event.target)) setCommunityOpen(false);
-    if (!header.contains(event.target)) setMobileOpen(false);
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-      setCommunityOpen(false);
-      setMobileOpen(false);
-    }
-  });
+  document.querySelectorAll('[data-site-header]').forEach((header) => {
+    const active = header.dataset.currentPage;
+    const links = NAV_ITEMS.map((item) => {
+      const link = `<a href="${item.href}"${item.id === active ? ' aria-current="page"' : ''}>${item.label}</a>`;
+      if (!item.children) return link;
+      const sub = item.children.map(([label, href]) => `<a href="${href}">${label}</a>`).join('');
+      return `<div class="top-group">${link}<div class="top-sub">${sub}</div></div>`;
+    }).join('');
+    header.innerHTML = `
+      <a class="top-logo" href="./index.html"><img src="./logo-mark.png" alt=""><span><strong>두껍아 두껍아</strong>입주청소 전문업체</span></a>
+      <nav id="top-menu" aria-label="주요 메뉴">${links}</nav>
+      <div class="top-social">
+        <a href="https://www.instagram.com/real_hoo_ki/" ${NEW_TAB} aria-label="인스타그램">${ICONS.instagram}</a>
+        <a href="https://blog.naver.com/rofnine" ${NEW_TAB} aria-label="네이버 블로그"><b>B</b></a>
+        <a href="${TALK_URL}" ${NEW_TAB} aria-label="네이버 톡톡">${ICONS.talk}</a>
+        <a href="tel:010-8246-1832" aria-label="전화">${ICONS.phone}</a>
+      </div>
+      <button class="top-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="top-menu">${ICONS.menu}</button>`;
 
-  updateHeaderTone();
-  if (isOverlayHeader) window.addEventListener('scroll', updateHeaderTone, { passive: true });
-}
-
-document.querySelectorAll('[data-site-header]').forEach(initHeader);
+    const button = header.querySelector('.top-button');
+    const setOpen = (open) => {
+      header.classList.toggle('is-open', open);
+      button.setAttribute('aria-expanded', String(open));
+      button.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    };
+    const onScroll = () => header.classList.toggle('is-solid', window.scrollY > 30);
+    button.addEventListener('click', () => setOpen(!header.classList.contains('is-open')));
+    document.addEventListener('click', (event) => { if (!header.contains(event.target)) setOpen(false); });
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') setOpen(false); });
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  });
+}());
